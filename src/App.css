@@ -1,0 +1,391 @@
+
+/* ==============================
+   GLOBAL STYLING
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f8ff;
+  color: #172b4d;
+}
+
+.app {
+  text-align: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #142b52;
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+/* ==============================
+   HOME SECTION
+================================ */
+
+.home {
+  max-width: 1350px;
+  margin: 35px auto;
+  padding: 25px;
+}
+
+.home h2 {
+  font-size: 34px;
+  font-weight: 750;
+  color: #142b52;
+  margin-bottom: 28px;
+}
+
+/* ==============================
+   SEARCH FORM
+================================ */
+
+.search-form {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0 30px;
+  flex-wrap: wrap;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 16px 22px;
+  border: 1px solid #dce5f5;
+  border-radius: 14px;
+  background: white;
+  font-size: 16px;
+  outline: none;
+  box-shadow: 0 4px 15px rgba(30, 70, 130, 0.06);
+  transition: 0.3s;
+}
+
+.search-form input:focus {
+  border-color: #1264dc;
+  box-shadow: 0 0 0 4px rgba(18, 100, 220, 0.10);
+}
+
+.search-form button {
+  padding: 14px 30px;
+  background: #1264dc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-form button:hover {
+  background: #084db5;
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   PRODUCT GRID
+================================ */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* ==============================
+   PRODUCT CARD
+================================ */
+
+.product-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid #e8eef8;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 20px rgba(25, 60, 110, 0.06);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(25, 75, 150, 0.13);
+  border-color: #c9dcff;
+}
+
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  padding: 22px;
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+/* ==============================
+   PRODUCT INFORMATION
+================================ */
+
+.product-info {
+  padding: 20px 22px 25px;
+  text-align: center;
+  flex: 1;
+}
+
+.brand {
+  color: #8291a8;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.product-info h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #263d60;
+  line-height: 1.5;
+  margin-bottom: 13px;
+}
+
+.description {
+  color: #77869c;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* ==============================
+   PRODUCT PRICE
+================================ */
+
+.price {
+  color: #1264dc;
+  font-size: 23px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.home > button {
+  display: block;
+  margin: 30px auto;
+  padding: 14px 35px;
+  background: #1264dc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(18, 100, 220, 0.18);
+}
+
+.home > button:hover {
+  background: #084db5;
+  transform: translateY(-2px);
+}
+
+.home > button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ==============================
+   PRODUCT DETAIL PAGE
+================================ */
+
+.detail-content {
+  display: flex;
+  gap: 45px;
+  margin-top: 35px;
+  padding: 30px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(25, 60, 110, 0.07);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.detail-content img {
+  width: 100%;
+  max-width: 450px;
+  height: 380px;
+  object-fit: contain;
+  border-radius: 15px;
+  background: #f8faff;
+}
+
+.detail-info {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+.detail-info h2 {
+  font-size: 28px;
+  color: #172f55;
+  margin-bottom: 18px;
+}
+
+.detail-info p {
+  color: #66758b;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 25px 12px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .home {
+    margin: 15px auto;
+    padding: 10px;
+  }
+
+  .home h2 {
+    font-size: 25px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .product-card img {
+    height: 230px;
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  .detail-content {
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .detail-content img {
+    height: 260px;
+  }
+
+  .detail-info h2 {
+    font-size: 23px;
+  }
+}
+
+
+/* ===== TEXT VISIBILITY FIX ===== */
+
+body,
+.app,
+.home {
+  color: #172b4d !important;
+}
+
+/* Main headings */
+h1,
+h2,
+h3 {
+  color: #172b4d !important;
+}
+
+/* Search input */
+.search-form input {
+  color: #172b4d !important;
+  background-color: #ffffff !important;
+  -webkit-text-fill-color: #172b4d !important;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid #cbdaf0;
+}
+
+/* Search placeholder */
+.search-form input::placeholder {
+  color: #8492a6 !important;
+  opacity: 1;
+  -webkit-text-fill-color: #8492a6 !important;
+}
+
+/* Product details */
+.product-info {
+  color: #172b4d !important;
+}
+
+.product-info h3 {
+  color: #263d60 !important;
+}
+
+.brand {
+  color: #647b9c !important;
+}
+
+.description {
+  color: #64748b !important;
+}
+
+.price {
+  color: #1264dc !important;
+}
+
+/* Buttons */
+.search-form button,
+.home > button {
+  color: #ffffff !important;
+}
+
+/* Product links */
+.product-card {
+  color: #172b4d !important;
+  text-decoration: none;
+}
