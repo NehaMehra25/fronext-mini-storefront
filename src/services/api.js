@@ -1,7 +1,6 @@
 
 const BASE_URL = "https://api.fronextgroup.com/api/v1";
 
-// Get all products
 export async function getProducts(page = 1, limit = 10) {
   const response = await fetch(
     `${BASE_URL}/products?page=${page}&limit=${limit}`
@@ -20,7 +19,6 @@ export async function getProducts(page = 1, limit = 10) {
   return result.data.list;
 }
 
-// Search products
 export async function searchProducts(query, page = 1, limit = 10) {
   const response = await fetch(
     `${BASE_URL}/products/search?q=${encodeURIComponent(query)}&page=${page}&limit=${limit}`
@@ -39,7 +37,6 @@ export async function searchProducts(query, page = 1, limit = 10) {
   return result.data.list;
 }
 
-// Get single product by slug
 export async function getProductBySlug(slug) {
   const response = await fetch(
     `${BASE_URL}/products/slug/${encodeURIComponent(slug)}`

@@ -1,8 +1,3 @@
-
-/* ==============================
-   GLOBAL STYLING
-================================ */
-
 * {
   margin: 0;
   padding: 0;
@@ -29,9 +24,6 @@ h1 {
   letter-spacing: -1px;
 }
 
-/* ==============================
-   HOME SECTION
-================================ */
 
 .home {
   max-width: 1350px;
@@ -46,9 +38,6 @@ h1 {
   margin-bottom: 28px;
 }
 
-/* ==============================
-   SEARCH FORM
-================================ */
 
 .search-form {
   display: flex;
@@ -92,20 +81,12 @@ h1 {
   transform: translateY(-2px);
 }
 
-/* ==============================
-   PRODUCT GRID
-================================ */
-
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
   align-items: stretch;
 }
-
-/* ==============================
-   PRODUCT CARD
-================================ */
 
 .product-card {
   background: white;
@@ -140,9 +121,6 @@ h1 {
   transform: scale(1.04);
 }
 
-/* ==============================
-   PRODUCT INFORMATION
-================================ */
 
 .product-info {
   padding: 20px 22px 25px;
@@ -172,9 +150,6 @@ h1 {
   margin-bottom: 15px;
 }
 
-/* ==============================
-   PRODUCT PRICE
-================================ */
 
 .price {
   color: #1264dc;
@@ -183,9 +158,6 @@ h1 {
   margin-top: 12px;
 }
 
-/* ==============================
-   BUTTONS
-================================ */
 
 .home > button {
   display: block;
@@ -212,10 +184,6 @@ h1 {
   cursor: not-allowed;
   transform: none;
 }
-
-/* ==============================
-   PRODUCT DETAIL PAGE
-================================ */
 
 .detail-content {
   display: flex;
@@ -257,9 +225,6 @@ h1 {
   margin-bottom: 15px;
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-================================ */
 
 @media (max-width: 992px) {
   .product-grid {
@@ -325,7 +290,6 @@ h1 {
 }
 
 
-/* ===== TEXT VISIBILITY FIX ===== */
 
 body,
 .app,
@@ -333,14 +297,13 @@ body,
   color: #172b4d !important;
 }
 
-/* Main headings */
 h1,
 h2,
 h3 {
   color: #172b4d !important;
 }
 
-/* Search input */
+
 .search-form input {
   color: #172b4d !important;
   background-color: #ffffff !important;
@@ -350,14 +313,13 @@ h3 {
   border: 1px solid #cbdaf0;
 }
 
-/* Search placeholder */
+
 .search-form input::placeholder {
   color: #8492a6 !important;
   opacity: 1;
   -webkit-text-fill-color: #8492a6 !important;
 }
 
-/* Product details */
 .product-info {
   color: #172b4d !important;
 }
@@ -378,13 +340,12 @@ h3 {
   color: #1264dc !important;
 }
 
-/* Buttons */
+
 .search-form button,
 .home > button {
   color: #ffffff !important;
 }
 
-/* Product links */
 .product-card {
   color: #172b4d !important;
   text-decoration: none;
